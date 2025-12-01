@@ -1,0 +1,348 @@
+@font-face {
+    font-family: font1;
+    src: url(./fonts/Mona-Sans-870dff5a10221ba7d01cc47eca10d0b2f911bd4196bb941985490bd8c7363cd9.woff2);
+}
+@font-face {
+    font-family: font2;
+    src: url(./fonts/WFVisualSans-RegularText-46461986901f80620e484e70aa8cbb90ede25a01351d464819a4e47a3f38ea43.woff2);
+}
+@font-face {
+    font-family: font3;
+    src: url(./fonts/WFVisualSans-SemiBold-aa0e55353b6a1b897f76a0fcbf5561fa243ce1b8b9f6aebcb5a186f0536713b1.woff2);
+}
+@font-face {
+    font-family: logo;
+    src: url(./fonts/Southern\ Beach.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+#nav{
+    height: 65px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+#section{
+    height: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+#section-1{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+#left-section{
+    height: 500px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+#left-heading-section{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    font-family: font1;
+    margin-left: 90px;
+    font-size: 30px;
+}
+#left-heading-section h1{
+    font-weight: 600;
+}
+#left-heading-section p{
+    font-size: 18px;
+    font-weight: 300;
+    color: rgb(87, 87, 87);
+}
+#left-buttons-section{
+    height: 15%;
+    width: 100%;
+    display: flex ;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 90px;
+}
+#left-buttons-section button{
+    background-color: transparent;
+    color: black;
+    padding: 15px 25px;
+    border: none;
+}
+#left-buttons-section button:nth-child(1){
+    background-color: black;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 65px;
+}
+#left-input-section{
+    height: 20%;
+    width: 100%;
+}
+#left-input-section #search{
+    font-size: 15px;
+    background-color: #F8F8FC;
+    border: none;
+    color: black;
+    border-radius: 65px;
+    height: 60%;
+    margin-left: 90px;
+    width: 70%;
+    margin-top: 20px;
+    
+}
+#left-input-section #search i{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(252, 100, 227);
+}
+#left-menu-section{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-left: -75px;
+    gap: 17px;
+}
+#left-menu-section p{
+    font-weight: 700;
+}
+#left-menu-section button{
+    padding: 5px 10px;
+    border-radius: 65px;
+    background-color: transparent;
+    border: 1px solid rgb(188, 188, 188);
+    font-family: font1;
+    font-weight: 500;
+}
+#right-section{
+    height: 500px;
+    width: 50%;
+}
+#video{
+    position: relative; 
+    width: 700px; 
+    height: 450px; 
+}
+
+#video video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 20px;
+}
+#section-2{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: -10px;
+}
+#headline{
+    height: 50%;
+    width: 90%;
+    border: none;
+    border-radius: 65px;
+    background-color: #F8F8FC;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+#headline button{
+    padding: 10px 20px;
+    border: 2px solid rgb(242, 186, 255);
+    border-radius: 30px;
+    background-color: white;
+    margin-left: 20px;
+}
+#filters{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+#left-filter{
+    height: 100%;
+    width: 20%;
+    margin-left: 90px;
+    display: flex;
+    align-items: center;
+}
+#left-filter button{
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid rgb(182, 182, 182);
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: font1;
+}
+#middle-filter{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+}
+#middle-filter button{
+    background-color: transparent;
+    border: none;
+    font-size: 15px;
+    font-family: font1;
+    font-weight: 600;
+}
+
+#right-filter{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+    margin-right: 60px;
+}
+#right-filter button{
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid rgb(182, 182, 182);
+    border-radius: 30px;
+    font-family: font1;
+    font-weight: 600;
+}
+#left-nav{
+    height: 65px;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+}
+#right-nav{
+    height: 65px;
+    width: 50%;
+}
+#left-left-nav{
+    height: 65px;
+    width: 30%;
+}
+#left-right-nav{
+    height: 65px;
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+}
+#left-left-nav h1{
+    font-size: 45px;
+    font-weight: 700;
+    font-family: logo;
+    margin-left: 50px;
+}
+#left-right-nav h4{
+    font-size: 15px;
+    font-family: font1;
+    font-weight: 500;
+}
+#right-nav{
+    height: 65px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+}
+#signup button{
+    background-color: transparent;
+    font-family: font3;
+    border: none;
+    font-size: 15px;
+}
+#login button{
+    background-color: black;
+    font-family: font3;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    margin-right: 15px;
+    border-radius: 65px;
+}
+#section-3{
+    height: 300px;
+    width: 100%;
+}
+#cards{
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+}
+
+#card{
+    width: 350px; /* apne hisaab se change karo */
+
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#top img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* image fit karegi */
+    display: block; /* gap remove */
+}
+
+#top{
+    position: relative;
+    padding: 10px;
+}
+
+#bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 20px;
+    gap: 5px;
+}
+#bottom img{
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+}
+#bottom button{
+    padding: 2px 4px;
+    background-color: rgb(187, 187, 187);
+    border: 1px solid rgb(172, 172, 172);
+    font-size: 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    color: white;
+}
